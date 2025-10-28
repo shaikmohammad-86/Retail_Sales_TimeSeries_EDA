@@ -21,7 +21,7 @@ This project performs **Exploratory Data Analysis (EDA)** on monthly retail sale
 ## 🧰 Tools & Libraries
 - Python, Pandas, NumPy  
 - Matplotlib, Statsmodels  
-- Jupyter Notebook  
+- Visual Studio 
 
 ---
 
@@ -55,4 +55,5 @@ Extend this analysis to **forecasting** using:
 ## 🧑‍💻 Author
 **Shaik Mohammad**
 Connect on [LinkedIn](https://www.linkedin.com/in/shaik-mohammad-4815b8315)  
+
 
