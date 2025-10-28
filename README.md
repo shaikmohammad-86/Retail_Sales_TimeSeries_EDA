@@ -37,10 +37,10 @@ This project performs **Exploratory Data Analysis (EDA)** on monthly retail sale
 ## 📎 Files
 | File | Description |
 |------|--------------|
-| `EDA_Project.ipynb` | Full Jupyter Notebook with all 8 steps |
-| `EDA_Short_Code.py` | Concise version of the EDA in Python |
+| `Final_Project.py` | Python Visual Studio Code with all 8 steps |
+| `Project Details.docx` | Objective and Details of the Project |
 | `dataset.csv` | Monthly retail sales data (2015–2023) |
-| `eda_plots/` | Folder containing key visualization outputs |
+| `EDA_Plots.zip` | Folder containing key visualization outputs |
 
 ---
 
@@ -55,3 +55,4 @@ Extend this analysis to **forecasting** using:
 ## 🧑‍💻 Author
 **Shaik Mohammad**
 Connect on [LinkedIn](https://www.linkedin.com/in/shaik-mohammad-4815b8315)  
+
